@@ -1,6 +1,5 @@
 # AirPilot AI
-
-**Tagline:** *"Understand Your Air. Protect Your Tomorrow."*
+ *"Understand Your Air. Protect Your Tomorrow."*
 
 AirPilot AI is a full-stack environmental intelligence platform that combines real-world air quality observations (OpenAQ v3), atmospheric forecasts and meteorological data (Open-Meteo), official **Indian CPCB National Air Quality Index (NAQI)** methodology, and **Google Gemini** (`@google/genai`) to transform complex environmental data into explainable, personalized everyday decisions.
 

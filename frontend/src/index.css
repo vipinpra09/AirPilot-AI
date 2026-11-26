@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0B2239;
+  --color-navy-light: #1D3B58;
+  --color-teal: #167D8D;
+  --color-teal-dark: #0F5E6B;
+  --color-mint: #5CD0B7;
+  --color-cloud: #F2F7FA;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #F2F7FA;
+    background-image:
+      radial-gradient(at 0% 0%, rgba(22, 125, 141, 0.07) 0px, transparent 48%),
+      radial-gradient(at 100% 0%, rgba(92, 208, 183, 0.09) 0px, transparent 44%);
+    background-attachment: fixed;
+    color: #0F2740;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Smooth thin scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(16, 42, 67, 0.16);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(22, 125, 141, 0.35);
+}
+
+/* Leaflet map container fix */
+.leaflet-container {
+  font-family: var(--font-sans);
+  z-index: 1;
+}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="apBg" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B2239" />
+      <stop offset="55%" stop-color="#147D8D" />
+      <stop offset="100%" stop-color="#4FD1B8" />
+    </linearGradient>
+    <linearGradient id="apWing" x1="16" y1="18" x2="48" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#D7FFF5" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#apBg)" />
+  <path
+    d="M17 38.5C22.5 34.5 28.5 34.5 34 37.5C39.5 40.5 44 39.5 48 36"
+    stroke="#7CEAD2"
+    stroke-width="2.6"
+    stroke-linecap="round"
+    opacity="0.85"
+  />
+  <path
+    d="M18 45.5C23.5 42.5 29.5 42.5 34.5 45C39.2 47.3 43.2 46.5 46.5 44"
+    stroke="#7CEAD2"
+    stroke-width="2.2"
+    stroke-linecap="round"
+    opacity="0.55"
+  />
+  <path
+    d="M32 14L46.5 34.5L32 28.5L17.5 34.5L32 14Z"
+    fill="url(#apWing)"
+  />
+  <circle cx="32" cy="23.5" r="2.2" fill="#147D8D" />
+</svg>
